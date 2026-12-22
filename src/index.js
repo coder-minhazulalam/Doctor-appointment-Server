@@ -38,6 +38,10 @@ app.use('/api/admin', adminRoutes)
 
 app.get('/', (req, res) => res.send('MediCare Connect API'))
 
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', service: 'medicare-connect-api', timestamp: new Date().toISOString() })
+})
+
 connectDB()
   .then(() => {
     app.listen(PORT, () => console.log(`Server running on port ${PORT}`))

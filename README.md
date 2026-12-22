@@ -63,3 +63,19 @@ The API runs at `http://localhost:5000`.
 ## Notes
 
 The client lives in `../medicare-connect-client`. Start both projects locally to test the full booking, payment, prescription, and admin workflows.
+# MediCare Connect API
+
+Express and MongoDB backend for the Doctor Appointment Management System.
+
+## Local setup
+
+```bash
+npm install
+copy .env.example .env
+npm run dev
+```
+
+Set `MONGODB_URI` (or `AUTH_DB_URI`), `JWT_SECRET`, and `CLIENT_URL` in `.env`.
+Never commit `.env` or production secrets.
+
+Health check: `GET http://localhost:5000/api/health`
